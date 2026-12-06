@@ -9,7 +9,7 @@
 
 ## 🚀 Запуск веб-приложения
 
-👉 **[ОТКРЫТЬ ОНЛАЙН-ТЕРМИНАЛ (TRILOGY EDITION)](https://SlidoJamesMax.github.io/code-mw-alt-x-terminal/)**
+👉 **[ОТКРЫТЬ ОНЛАЙН-ТЕРМИНАЛ (TRILOGY EDITION)](https://slidojamesmax.github.io/Code-Mw-Alt-x-translater-/)**
 
 ---
 
