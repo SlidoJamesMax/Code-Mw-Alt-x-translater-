@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>CODE MW ALT/X — Terminal v1.0</title>
+<style>
+  body { margin: 0; background: #0b0e14; color: #e6edf3; font-family: sans-serif; padding: 20px; display: flex; justify-content: center; }
+  .box { width: 100%; max-width: 850px; background: #131822; border: 1px solid #2a3447; border-radius: 12px; padding: 24px; }
+  h1 { margin: 0 0 6px; color: #00e5ff; font-size: 1.4rem; }
+  p { margin: 0 0 20px; color: #8b949e; font-size: 0.9rem; }
+  .row { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+  select, textarea { width: 100%; background: #0b0e14; color: #fff; border: 1px solid #2a3447; border-radius: 8px; padding: 10px; font-size: 1rem; }
+  textarea { min-height: 110px; font-family: monospace; margin-bottom: 14px; }
+  button { background: #00e5ff; color: #05080d; border: none; padding: 10px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 0.95rem; }
+  button.sec { background: #1a2130; color: #fff; border: 1px solid #2a3447; }
+  .foot { margin-top: 16px; font-size: 0.8rem; color: #8b949e; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>CODE MW ALT/X // TERMINAL v1.0</h1>
+  <p>Шифратор и дешифратор трилогии (Протоколы №01 – №30)</p>
+
+  <div class="row">
+    <select id="sel">
+      <option value="1">№01. STANDARD — Базовый 4-значный Юникод</option>
+      <option value="2">№02. +1 SHIFT — Сдвиг на +1</option>
+      <option value="3">№03. REV — Зеркальный разворот блока</option>
+      <option value="4">№04. MIX — Сэндвич-склейка пар</option>
+      <option value="5">№05. CROSS — Матрица 4x4 по вертикали</option>
+      <option value="6">№06. GHOST — Рваная лента + шум X/Y/Z</option>
+      <option value="7">№07. DUAL — Двойное дно на месте нуля</option>
+      <option value="8">№08. WING — Шрифт Wingdings (F0)</option>
+      <option value="9">№09. FAKE — Ложный слэш (2+2)</option>
+      <option value="10">№10. SYM — Открытая 1-я буква + слитный код</option>
+      <option value="11">№11. CASE — Регистровый замок (a-f / A-F)</option>
+      <option value="12">№12. JUMP — Прыжок: нечётные, затем чётные</option>
+      <option value="13">№13. FLIP — Зеркальное дополнение (0-F)</option>
+      <option value="14">№14. SNAKE — Чередование прямой и REV записи</option>
+      <option value="15">№15. ECHO — Дубли с ложным префиксом 00</option>
+      <option value="16">№16. SWING — Маятник сдвигов (+1 / -1)</option>
+      <option value="17">№17. FRAME — Скобки 005B/005D и дефисы</option>
+      <option value="18">№18. COUNT — Прогрессивный сдвиг (+1, +2, +3)</option>
+      <option value="19">№19. SCRAMBLE — Перестановка 3-1-4-2 и +2</option>
+      <option value="20">№20. ULTRA — Каскад FLIP - JUMP - SNAKE</option>
+      <option value="21">№21. LINK — Цифровая сцепка по хвосту (0-9)</option>
+      <option value="22">№22. KEYMAP — Слепая раскладка (Рус / Англ)</option>
+      <option value="23">№23. WORDREV — Зеркальный разворот слов</option>
+      <option value="24">№24. MASK — Камуфляж (позиции 2-4-6-8)</option>
+      <option value="25">№25. CHESS — Матрица со сдвигом 0-1-2-3</option>
+      <option value="26">№26. BAR — Штрихкод с чертой | и //</option>
+      <option value="27">№27. TRAP — Ложный код 003F на 3-м месте</option>
+      <option value="28">№28. SPLIT — Склейка пар: REV + Прямой</option>
+      <option value="29">№29. SWAP — Подмена префиксов (04 / 00)</option>
+      <option value="30">№30. OMEGA — Супер-каскад KEYMAP-WORDREV-MASK</option>
+    </select>
+  </div>
+
+  <textarea id="inp" placeholder="Введите слово или зашифрованный код..."></textarea>
+
+  <div class="row">
+    <button onclick="runApp('enc')">🔒 Зашифровать</button>
+    <button onclick="runApp('dec')">🔓 Расшифровать</button>
+    <button class="sec" onclick="copyOut()">📋 Скопировать</button>
+    <button class="sec" onclick="clearOut()">🧹 Очистить</button>
+  </div>
+
+  <textarea id="out" readonly placeholder="Результат появится здесь..."></textarea>
+
+  <div class="foot">
+    <span>© 2026 Slido James Max • With Google AI</span>
+    <span>CRC-CHK: 0x001E // NEXT_PTR: 0x001F…</span>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
