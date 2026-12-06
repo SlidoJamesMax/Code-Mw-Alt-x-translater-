@@ -9,7 +9,7 @@ Official web-based encoder and decoder for the **CODE MW ALT/X** cryptographic s
 
 ## 🚀 Launch Web Terminal
 
-👉 **[LAUNCH ONLINE TERMINAL (TRILOGY EDITION)](https://SlidoJamesMax.github.io/code-mw-alt-x-terminal/)**
+👉 **[LAUNCH ONLINE TERMINAL (TRILOGY EDITION)](https://slidojamesmax.github.io/Code-Mw-Alt-x-translater-/)**
 
 ---
 
